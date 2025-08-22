@@ -1,0 +1,105 @@
+
+   body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+  
+  /* Glass container */
+  .container {
+    width: 380px;
+    padding: 2.5rem;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    color: #f8fafc;
+  }
+  
+  /* Title */
+  .auth-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #38bdf8; /* Cyan accent */
+  }
+  
+  /* Input fields */
+  .auth-inpute {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 10px 0;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #f8fafc;
+    font-size: 1rem;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .auth-inpute:focus {
+    border-color: #38bdf8;
+    background: rgba(255, 255, 255, 0.15);
+    outline: none;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
+  }
+  
+  /* Button */
+  .auth-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  
+  .auth-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.6);
+  }
+  
+  /* Links */
+  .auth-link {
+    margin-top: 15px;
+    font-size: 0.95rem;
+  }
+  
+  .auth-link a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+  
+  .auth-link a:hover {
+    color: #fbbf24; /* amber hover */
+  }
+  
+  /* Messages */
+  .auth-message {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+  }
+  
+  .auth-message.success {
+    color: #22c55e; /* green */
+  }
+  
+  .auth-message.error {
+    color: #ef4444; /* red */
+  }
+  
